@@ -20,5 +20,5 @@ subnet 192.168.1.0 netmask 255.255.255.0 {
     option domain-name "serverDHCP";
     option broadcast-address 192.168.1.255;
 }
-
+```
 
