@@ -23,7 +23,7 @@ subnet 192.168.1.0 netmask 255.255.255.0 {
 ```
 
 ## 3. Configura las interfaces de red para el DHCP
-Edita el archivo /etc/default/isc-dhcp-server y especifica la interfaz de red que utilizará el servidor DHCP. Por ejemplo, si la interfaz es enp0s3:
+Edita el archivo _/etc/default/isc-dhcp-server_ y especifica la interfaz de red que utilizará el servidor DHCP. Por ejemplo, si la interfaz es enp0s3:
 ```bash
 INTERFACESv4="enp0s3"
 INTERFACESv6=""
