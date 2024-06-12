@@ -1,5 +1,3 @@
-# Primeros pasos
-
 ## Introducción
 
 Bienvenido(a) a la documentación del proyecto final del curso de Sistemas Operativos de la Universidad Simón Bolívar, semestre 2024-1. En esta Wiki se detallará todo el proceso de diseño, configuración y prueba de una red siguiendo la topología proporcionada.
